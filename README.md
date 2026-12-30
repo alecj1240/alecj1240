@@ -1,9 +1,7 @@
 ### Hey 👋 I'm Alec
 
-I'm studying at UBC (Computer Science and Business) 🇨🇦
+I like to build products around things that are interesting to me. 
 
-I've worked at Stripe 💳 and Tesla 🔋
-
-**I mostly build in Ruby, Javascript, and Go**
+I work on Experimental Projects at Stripe 💳
 
 📫 Feel free to send me an email `['alecjones', '@', 'hey.com']` 
